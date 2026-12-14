@@ -3,9 +3,6 @@ name: Site
 # The site (D25): the landing page, the invite page and version.json, built from site/ and
 # published to GitHub Pages whenever main changes them or the version.
 on:
-  push:
-    branches: [main]
-    paths: ["site/**", "Cargo.toml", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 permissions: {}
